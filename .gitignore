@@ -1,0 +1,40 @@
+# Environment & credentials
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large dataset files (stored in S3)
+*.pkl
+Dataset1/
+Dataset2/
+
+# YOLO run outputs
+runs/
+
+# Temp files
+temp/
+transformation/
+
+# Static uploads/outputs (runtime generated)
+static/uploads/*
+static/outputs/*
+static/results/*
+static/transforms/*
+!static/uploads/.gitkeep
+!static/outputs/.gitkeep
+!static/results/.gitkeep
+!static/transforms/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
